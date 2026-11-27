@@ -1,0 +1,8 @@
+{
+  "name": "The Royal Spa Thane",
+  "description": "The Royal Spa Thane — Professional spa, massage, and relaxation sanctuary at Lake City, Samata Nagar, Kapurbawdi Junction, Thane West.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

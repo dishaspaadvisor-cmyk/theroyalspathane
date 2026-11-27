@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://theroyalspathane.in/sitemap.xml
